@@ -20,7 +20,7 @@ router.get("/prices", async (req, res) => {
 
     res.json({
       success: true,
-      source: "data.gov.in / AGMARKNET",
+      source: data.source || "AGMARKNET 2.0",
       total: Number(data.total) || 0,
       count: (data.records || []).length,
       records: data.records || []
